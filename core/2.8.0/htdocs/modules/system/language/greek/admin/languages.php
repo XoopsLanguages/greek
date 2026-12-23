@@ -2,7 +2,7 @@
 
 define('_AM_SYSTEM_LANGUAGES_FLAG', 'Σημαία (προαιρετικό)');
 define('_AM_SYSTEM_LANGUAGES_FLAG_NONE', 'Αυτόματη σημαία (με βάση τη γλώσσα)');
-define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Μια σημαία εκχωρείται αυτόματα. Επιλέξτε ένα τοπικό PNG από εικόνες/σημαίες για να το παρακάμψετε ή διαγράψτε το όνομα αρχείου για να επαναφέρετε την αυτόματη επιλογή.');
+define('_AM_SYSTEM_LANGUAGES_FLAG_HELP', 'Μια σημαία εκχωρείται αυτόματα. Επιλέξτε άλλη από το images/flags ή την αυτόματη σημαία για να επιστρέψετε.');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_TITLE', 'Λήψη αποτελεσμάτων');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_INSTALLED', 'Λήψη και εγκατάσταση');
 define('_AM_SYSTEM_LANGUAGES_RESULTS_DOWNLOADED', 'Το ZIP στάλθηκε στο πρόγραμμα περιήγησης (δεν έχει εγκατασταθεί)');
@@ -160,6 +160,8 @@ define('_AM_SYSTEM_LANGUAGES_BLOCK_RESULT', 'Τα αρχεία πηγής %d ε�
 define('_AM_SYSTEM_LANGUAGES_BLOCK_CODE', 'Προεπισκόπηση κώδικα');
 define('_AM_SYSTEM_LANGUAGES_FILTER', 'Φιλτράρισμα κατά όνομα ή κωδικό γλώσσας');
 define('_AM_SYSTEM_LANGUAGES_SELECTED', 'Επιλεγμένα (συμπεριλαμβανομένων των κρυφών σειρών):');
+define('_AM_SYSTEM_LANGUAGES_BROWSER', 'Εμφάνιση στους νέους επισκέπτες της γλώσσας του προγράμματος περιήγησής τους, αν είναι ενεργοποιημένη εδώ');
+define('_AM_SYSTEM_LANGUAGES_BROWSER_HELP', 'Διαφορετικά, οι νέοι επισκέπτες βλέπουν την προεπιλεγμένη γλώσσα. Το μπλοκ γλώσσας και η γλώσσα στο προφίλ χρήστη έχουν πάντα προτεραιότητα.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE', 'Εκκαθάριση προσωρινής μνήμης μετάφρασης');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGE_TIPS', 'Ανανεώστε τις μεταφράσεις μετά από μη αυτόματες επεξεργασίες. Επίσης διαγράφει όλη την αποδοθείσα κρυφή μνήμη εξόδου Smarty.');
 define('_AM_SYSTEM_LANGUAGES_CACHE_PURGED', 'Η μετάφραση και η απόδοση της κρυφής μνήμης εξόδου Smarty διαγράφηκαν.');

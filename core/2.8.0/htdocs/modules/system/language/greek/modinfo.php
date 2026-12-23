@@ -91,4 +91,5 @@ define('_MI_SYSTEM_MENUS_ACTIVE_DESC', 'Ενεργοποιήστε το ενσω
 // XOOPS 2.8.0
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES', 'Ενεργοποίηση διαχείρισης γλωσσών');
 define('_MI_SYSTEM_PREFERENCE_ACTIVE_LANGUAGES_DESC', 'Διαχειριστείτε το μητρώο τοπικών ρυθμίσεων, τα γλωσσικά πακέτα, τους ελέγχους υγείας και τις παρακάμψεις μετάφρασης του ιστότοπου.');
+define('_MI_SYSTEM_PREFERENCE_BROWSER_LANGUAGE', 'Έναρξη στη γλώσσα του προγράμματος περιήγησης');
 define('_MI_SYSTEM_BNAME14', 'Εναλλαγή γλώσσας');
