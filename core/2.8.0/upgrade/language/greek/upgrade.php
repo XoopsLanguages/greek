@@ -37,3 +37,6 @@ define('_CONTINUE', 'Συνέχεια');
 define('XOOPS_ERROR_ENCOUNTERED', 'Σφάλμα');
 define('XOOPS_ERROR_SEE_BELOW', 'Δείτε παρακάτω για τα μηνύματα.');
 define('_FILE_ACCESS_ERROR', 'Δεν ήταν δυνατή η πρόσβαση στο αρχείο %s');
+
+// ---- scaffolded for [greek] from english/upgrade/language/english/upgrade.php ----
+define('_TOGGLE_NAVIGATION', 'Εναλλαγή πλοήγησης');

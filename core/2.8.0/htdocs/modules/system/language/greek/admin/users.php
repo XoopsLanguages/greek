@@ -149,3 +149,6 @@ define('_AM_SYSTEM_USERS_UNKNOWN_GROUP', 'Άγνωστη ομάδα');
 
 //2.7.4
 define('_AM_SYSTEM_USERS_NO_SUCH_USER', 'Δεν υπάρχει τέτοιος χρήστης');
+
+// ---- scaffolded for [greek] from english/htdocs/modules/system/language/english/admin/users.php ----
+define('_AM_SYSTEM_USERS_INVALID_EMAIL', 'Η διεύθυνση email δεν είναι έγκυρη');

@@ -48,3 +48,13 @@ define('_MB_SYSTEM_REMEMBERME', 'Να με θυμάσαι');
 define('_MB_SYSTEM_BLOCK_HEIGHT', 'Ύψος Μπλοκ (γραμμές)');
 //2.7.0
 define('_MB_SYSTEM_WAITING_CONTENT_DEPRECATED', "Το μπλοκ 'Περιεχόμενα σε Αναμονή' είναι παρωχημένο από το XOOPS 2.5.11, παρακαλούμε χρησιμοποιήστε το module Αναμονής");
+
+// XOOPS 2.8.0
+define('_MB_SYSTEM_LANGUAGE_SWITCHER', 'Γλώσσα');
+define('_MB_SYSTEM_LANGUAGE_DISPLAY', 'Εμφάνιση γλώσσας');
+define('_MB_SYSTEM_LANGUAGE_FLAGS', 'Πλέγμα σημαιών');
+define('_MB_SYSTEM_LANGUAGE_BOTH', 'Σημαίες και εγγενή ονόματα');
+define('_MB_SYSTEM_LANGUAGE_NAMES', 'Μόνο εγγενή ονόματα');
+define('_MB_SYSTEM_LANGUAGE_DROPDOWN', 'Αναπτυσσόμενη λίστα');
+define('_MB_SYSTEM_LANGUAGE_COLUMNS', 'Στήλες (1–12)');
+define('_MB_SYSTEM_LANGUAGE_SIZE', 'Πλάτος σημαίας σε pixel (16–48)');

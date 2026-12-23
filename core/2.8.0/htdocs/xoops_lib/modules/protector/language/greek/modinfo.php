@@ -126,4 +126,7 @@ if (defined('FOR_XOOPS_LANG_CHECKER') || !defined($constpref . '_LOADED')) {
     // 3.60
     define($constpref . '_ADMINSTATS', 'Επισκόπηση');
     define($constpref . '_BANIP_TIME0DSC', 'Χρόνος αναστολής σε δευτερόλεπτα για αυτόματους αποκλεισμούς IP');
+    // 3.6.3
+    define($constpref . '_DISABLE_XMLRPC', 'XML-RPC');
+    define($constpref . '_DISABLE_XMLRPC_BUGS', 'Ευπάθειες XML-RPC και XOOPS 2.0.9.2');
 }

@@ -323,3 +323,33 @@ define('_MD_AM_TWOFACTORMODE', 'Έλεγχος ταυτότητας δύο πα�
 define('_MD_AM_TWOFACTORMODEDSC', 'Το Ανενεργό θέτει σε παύση κάθε έλεγχο δεύτερου παράγοντα διατηρώντας παράλληλα την εγγραφή κάθε μέλους. Το Προαιρετικό επιτρέπει στα μέλη να εγγράψουν εφαρμογή ελέγχου ταυτότητας ή κωδικούς email, και ελέγχει τα μέλη που έχουν ήδη εγγραφεί.');
 define('_MD_AM_TWOFACTORMODE_OFF', 'Ανενεργό (σε παύση)');
 define('_MD_AM_TWOFACTORMODE_OPTIONAL', 'Προαιρετικό');
+
+// ---- scaffolded for [greek] from english/htdocs/modules/system/language/english/admin/preferences.php ----
+define('_MD_AM_EDITORS', 'Επεξεργαστές');
+define('_MD_AM_SCEDITOR_TOOLBAR', 'Κουμπιά γραμμής εργαλείων SCEditor');
+define('_MD_AM_SCEDITOR_TOOLBARDSC', 'Κουμπιά που εμφανίζονται στη γραμμή εργαλείων του SCEditor. Διατηρούν την τυπική σειρά και ομαδοποίησή τους· αποεπιλέξτε ένα κουμπί για να το αποκρύψετε. Το κουμπί mp3 εμφανίζεται μόνο όταν η επέκταση mp3 είναι ενεργή στο config.php του textsanitizer (xoops_data/configs/textsanitizer/).');
+define('_MD_AM_SCEDITOR_PLUGINS', 'Πρόσθετα SCEditor');
+define('_MD_AM_SCEDITOR_PLUGINSDSC', 'Προαιρετικά πρόσθετα SCEditor προς φόρτωση: autosave (επαναφέρει μη υποβληθέν κείμενο), autoyoutube (μετατρέπει επικολλημένους συνδέσμους YouTube σε βίντεο), plaintext (επικόλληση ως απλό κείμενο), undo (ιστορικό αναίρεσης/επανάληψης).');
+define('_MD_AM_SCEDITOR_EMOTICONS', 'Ενεργοποίηση emoticons στο SCEditor;');
+define('_MD_AM_SCEDITOR_EMOTICONSDSC', 'Εμφανίζει το κουμπί emoticons και μετατρέπει τους κωδικούς smiley σε εικόνες κατά την πληκτρολόγηση. Τα smileys προέρχονται από το Σύστημα > Smilies.');
+define('_MD_AM_SCEDITOR_RESIZE', 'Να επιτρέπεται η αλλαγή μεγέθους του SCEditor;');
+define('_MD_AM_SCEDITOR_RESIZEDSC', 'Επιτρέπει στους χρήστες να σύρουν το κάτω άκρο για να αλλάξουν το μέγεθος του επεξεργαστή.');
+define('_MD_AM_SCEDITOR_AUTOEXPAND', 'Να μεγαλώνει το SCEditor μαζί με το περιεχόμενο;');
+define('_MD_AM_SCEDITOR_AUTOEXPANDDSC', 'Αυξάνει αυτόματα το ύψος του επεξεργαστή καθώς μεγαλώνει το κείμενο.');
+define('_MD_AM_SCEDITOR_SPELLCHECK', 'Ενεργοποίηση ορθογραφικού ελέγχου στο SCEditor;');
+define('_MD_AM_SCEDITOR_SPELLCHECKDSC', 'Χρησιμοποιεί τον ορθογραφικό έλεγχο του προγράμματος περιήγησης κατά την πληκτρολόγηση.');
+define('_MD_AM_SCEDITOR_WIDTH', 'Πλάτος SCEditor');
+define('_MD_AM_SCEDITOR_WIDTHDSC', 'Προεπιλεγμένο πλάτος, για παράδειγμα 100% ή 600px. Μια ενότητα που ορίζει δικό της πλάτος το διατηρεί.');
+define('_MD_AM_SCEDITOR_HEIGHT', 'Ύψος SCEditor');
+define('_MD_AM_SCEDITOR_HEIGHTDSC', 'Προεπιλεγμένο ύψος, για παράδειγμα 400px. Μια ενότητα που ορίζει δικό της ύψος το διατηρεί.');
+define('_MD_AM_SCEDITOR_DRAGDROPCAT', 'Κατηγορία εικόνων που αφήνονται στο SCEditor');
+define('_MD_AM_SCEDITOR_DRAGDROPCATDSC', 'ID της κατηγορίας εικόνων που δέχεται τις εικόνες που αφήνονται ή επικολλούνται στον επεξεργαστή (δείτε Σύστημα > Εικόνες). Το 0 απενεργοποιεί τη λειτουργία. Μόνο συνδεδεμένοι χρήστες που επιτρέπεται να μεταφορτώνουν σε αυτή την κατηγορία μπορούν να αφήνουν εικόνες.');
+
+// XOOPS 2.8.0
+define('_MD_AM_SAMESITE_LAX', 'Lax');
+define('_MD_AM_SAMESITE_STRICT', 'Strict');
+define('_MD_AM_SAMESITE_NONE', 'None');
+define('_MD_AM_MAILER_SMTP', 'SMTP');
+define('_MD_AM_MAILER_SMTPAUTH', 'SMTPAuth');
+define('_MD_AM_MAILER_QMAIL', 'qmail');
+define('_MD_AM_MODULE_THEME_SITE', '— Προεπιλογή ιστότοπου —');

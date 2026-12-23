@@ -68,3 +68,35 @@ define('THEME_ACCOUNT_TOOLBAR', 'Γραμμή Εργαλείων');
 //2.7.1
 //Comment view options (used by modules/system/system_comments_controls.tpl)
 define('THEME_COMMENT_OPTIONS', 'Επιλογές προβολής σχολίων');
+
+// XOOPS 2.8.0
+define('THEME_TOOLBAR_SHOW_BLOCK_EDIT', 'Επεξεργασία μπλοκ');
+define('THEME_TOOLBAR_EDIT_THIS_BLOCK', 'Επεξεργασία αυτού του μπλοκ');
+define('THEME_TOOLBAR_SETTINGS', 'Ρυθμίσεις');
+define('THEME_TOOLBAR_CONTROL_PANEL', 'Πίνακας ελέγχου');
+define('THEME_TOOLBAR_SYSTEM_CONFIG', 'Ρύθμιση συστήματος');
+define('THEME_TOOLBAR_PREFERENCES', 'Προτιμήσεις');
+define('THEME_TOOLBAR_SYSTEM_MODULE', 'Λειτουργική μονάδα συστήματος');
+define('THEME_TOOLBAR_GENERAL_SETTINGS', 'Γενικές ρυθμίσεις');
+define('THEME_TOOLBAR_MENUS', 'Μενού');
+define('THEME_TOOLBAR_LANGUAGES', 'Γλώσσες');
+define('THEME_TOOLBAR_TOOLS', 'Εργαλεία');
+define('THEME_TOOLBAR_SYSTEM_OPTIONS', 'Επιλογές συστήματος');
+define('THEME_TOOLBAR_MODULES', 'Λειτουργικές μονάδες');
+define('THEME_TOOLBAR_BLOCKS', 'Μπλοκ');
+define('THEME_TOOLBAR_TEMPLATES', 'Πρότυπα');
+define('THEME_TOOLBAR_MAINTENANCE', 'Συντήρηση');
+define('THEME_TOOLBAR_DEBUGMODE', 'Λειτουργία αποσφαλμάτωσης');
+define('THEME_TOOLBAR_THIS_MODULE', 'Αυτή η μονάδα');
+define('THEME_TOOLBAR_USER_TOOLS', 'Χρήστης');
+define('THEME_TOOLBAR_USERS', 'Χρήστες');
+define('THEME_TOOLBAR_GROUPS', 'Ομάδες');
+define('THEME_TOOLBAR_RANKS', 'Βαθμίδες');
+define('THEME_TOOLBAR_FIND', 'Αναζήτηση');
+define('THEME_TOOLBAR_MAIL', 'Αλληλογραφία');
+define('THEME_TOOLBAR_COMMENTS', 'Σχόλια');
+define('THEME_TOOLBAR_IMAGE_TOOLS', 'Εικόνα');
+define('THEME_TOOLBAR_IMAGES', 'Εικόνες');
+define('THEME_TOOLBAR_AVATARS', 'Άβαταρ');
+define('THEME_TOOLBAR_SMILIES', 'Φατσούλες');
+define('THEME_TOOLBAR_BANNERS', 'Διαφημίσεις');

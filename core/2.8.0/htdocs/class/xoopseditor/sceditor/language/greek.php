@@ -39,3 +39,9 @@ define('_XOOPS_EDITOR_SCEDITOR_WIDTH_PROMPT', 'Πλάτος:');
 define('_XOOPS_EDITOR_SCEDITOR_HEIGHT_PROMPT', 'Ύψος:');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI', 'Σύνδεσμος wiki');
 define('_XOOPS_EDITOR_SCEDITOR_WIKI_PROMPT', 'Σελίδα wiki:');
+
+// ---- scaffolded for [greek] from english/htdocs/class/xoopseditor/sceditor/language/english.php ----
+define('_XOOPS_EDITOR_SCEDITOR_MP3', 'Ήχος MP3');
+define('_XOOPS_EDITOR_SCEDITOR_MP3_PROMPT', 'URL MP3 (https://.../file.mp3):');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_FAILED', 'Δεν ήταν δυνατή η μεταφόρτωση της εικόνας:');
+define('_XOOPS_EDITOR_SCEDITOR_UPLOAD_TOOBIG', 'Η εικόνα είναι μεγαλύτερη από όσο επιτρέπει αυτή η κατηγορία εικόνων.');

@@ -79,3 +79,7 @@ define('_AM_SYSTEM_ACTIVE', 'Ενεργό');
 // Menus
 define('_AM_SYSTEM_MENUS', 'Μενού');
 define('_AM_SYSTEM_MENUS_DESC', 'Διαχείριση μενού πλοήγησης ιστότοπου');
+
+// XOOPS 2.8.0
+define('_AM_SYSTEM_LANGUAGES', 'Γλώσσες');
+define('_AM_SYSTEM_LANGUAGES_DESC', 'Διαχείριση των εγκατεστημένων γλωσσών του περιβάλλοντος, της κατάστασης των πακέτων γλώσσας και των μεταφράσεων που αντικαθιστά ο ιστότοπος.');

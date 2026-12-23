@@ -56,3 +56,9 @@ define('_OXYGEN_HELP_DESC_3', 'Αν χρειάζεστε περισσότερη 
 
 //2.7.0
 define('_OXYGEN_COMPOSER_PACKAGES', 'Πακέτα Composer');
+
+// ---- scaffolded for [greek] from english/htdocs/modules/system/themes/transition/language/english/admin.php ----
+define('_OXYGEN_EDITORS', 'Επεξεργαστές');
+define('_OXYGEN_DARK_MODE', 'Σκούρα λειτουργία');
+define('_OXYGEN_COMPOSER_ADVISORIES_NONE', 'Καμία δημοσιευμένη προειδοποίηση ασφαλείας δεν αφορά εγκατεστημένη έκδοση (έλεγχος μέσω Packagist).');
+define('_OXYGEN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Ο έλεγχος προειδοποιήσεων ασφαλείας δεν είναι διαθέσιμος.');

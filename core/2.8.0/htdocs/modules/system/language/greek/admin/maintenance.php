@@ -60,3 +60,7 @@ define('_AM_SYSTEM_MAINTENANCE_DUMP_RECORDS', 'εγγραφή/εγγραφές')
 define('_AM_SYSTEM_MAINTENANCE_TIPS', '<ul>
 <li>Μπορείτε να εκτελέσετε μια απλή συντήρηση της εγκατάστασης XOOPS: καθαρίστε την cache και τον πίνακα συνεδριών, και κάντε συντήρηση των πινάκων σας</li>
 </ul>');
+
+// ---- scaffolded for [greek] from english/htdocs/modules/system/language/english/admin/maintenance.php ----
+define('_AM_SYSTEM_MAINTENANCE_DUMP_DIR_UNSAFE', 'Ο κατάλογος εξαγωγής δεν ήταν δυνατό να δημιουργηθεί ή να προστατευτεί, επομένως δεν γράφτηκε εξαγωγή.');
+define('_AM_SYSTEM_MAINTENANCE_DUMP_CHMOD_FAILED', 'Η εξαγωγή γράφτηκε, αλλά τα δικαιώματά της δεν ήταν δυνατό να περιοριστούν στον κάτοχο (0600). Ελέγξτε το αρχείο πριν το αφήσετε στον διακομιστή.');

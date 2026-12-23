@@ -129,3 +129,7 @@ define('_MODERN_MOD_LINKS', 'Σύνδεσμοι');
 
 // -- Charts: Dataset Labels --
 define('_MODERN_ITEMS', 'Στοιχεία');
+
+// ---- scaffolded for [greek] from english/htdocs/modules/system/themes/modern/language/english/main.php ----
+define('_MODERN_COMPOSER_ADVISORIES_NONE', 'Καμία δημοσιευμένη προειδοποίηση ασφαλείας δεν αφορά εγκατεστημένη έκδοση (έλεγχος μέσω Packagist).');
+define('_MODERN_COMPOSER_ADVISORIES_UNAVAILABLE', 'Ο έλεγχος προειδοποιήσεων ασφαλείας δεν είναι διαθέσιμος.');

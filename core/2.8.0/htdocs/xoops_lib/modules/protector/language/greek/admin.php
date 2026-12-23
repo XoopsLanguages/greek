@@ -11,7 +11,7 @@ define('_AM_TH_ΠΡΑΚΤΟΡΑΣ', 'AGENT');
 define('_AM_TH_TYPE', 'Τύπος');
 define('_AM_TH_DESCRIPTION', 'Περιγραφή');
 define('_AM_TH_BADIPS', 'Κακές IP<br><br><span style="font-weight:normal;">Γράψτε κάθε IP σε μια γραμμή<br>κενό σημαίνει ότι όλες οι IP επιτρέπονται</span>');
-define('_AM_TH_GROUP1IPS', 'Επιτρεπόμενες IP για Ομάδα=1<br><br><span style="font-weight:normal;">Γράψτε κάθε IP σε μια γραμμή.<br>192.168. σημαίνει 192.168.*<br>κενό σημαίνει ότι όλες οι IP επιτρέπονται</span>');
+define('_AM_TH_GROUP1IPS', 'Επιτρεπόμενες IP για Group=1<br><br><span style="font-weight:normal;">Εισαγάγετε μία διεύθυνση ή πρόθεμα ανά γραμμή. Τα προθέματα τελειώνουν με τελεία ή άνω και κάτω τελεία (192.168. ή 2001:db8:).<br>Συμπεριλάβετε την τρέχουσα IP σας ή αφήστε κενό για να επιτρέπονται όλες οι IP.</span>');
 define('_AM_LABEL_COMPACTLOG', 'Συμπτυγμένο αρχείο καταγραφής');
 define('_AM_BUTTON_COMPACTLOG', 'Συμπτύξτε το!');
 define('_AM_JS_COMPACTLOGCONFIRM', 'Οι διπλές εγγραφές (IP,Τύπος) θα αφαιρεθούν');
@@ -69,3 +69,6 @@ define('_AM_ADMINSTATS_LAST_HOUR', 'Τελευταία Ώρα');
 
 //2.7.1 backfilled translations
 define('_AM_TH_AGENT', 'AGENT');
+
+// ---- scaffolded for [greek] from english/htdocs/xoops_lib/modules/protector/language/english/admin.php ----
+define('_AM_MSG_GROUP1IPSINVALID', 'Καμία από τις δύο λίστες δεν αποθηκεύτηκε. Εισαγάγετε έγκυρες διευθύνσεις ή προθέματα της Ομάδας 1 που περιλαμβάνουν την τρέχουσα IP σας ή αφήστε το πεδίο κενό για να επιτρέπονται όλες οι IP.');

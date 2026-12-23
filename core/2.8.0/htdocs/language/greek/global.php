@@ -272,3 +272,11 @@ if (!defined('_TEXT_DIRECTION')) {
 if (!defined('_RTL')) {
     define('_RTL', _TEXT_DIRECTION === 'rtl' ? '1' : '0');
 }
+
+// ---- scaffolded for [greek] from english/htdocs/language/english/global.php ----
+define('_SHOW_PASSWORD', 'Εμφάνιση κωδικού πρόσβασης');
+define('_HIDE_PASSWORD', 'Απόκρυψη κωδικού πρόσβασης');
+define('_XOBJ_ERR_LEVEL_UNREADABLE', 'Ο λογαριασμός δεν αποθηκεύτηκε: δεν ήταν δυνατή η ανάγνωση του τρέχοντος επιπέδου του. Δοκιμάστε ξανά.');
+define('_XOBJ_ERR_LEVEL_DEVICES', 'Ο λογαριασμός δεν ενεργοποιήθηκε: δεν ήταν δυνατή η διαγραφή των αποθηκευμένων συσκευών του. Δοκιμάστε ξανά.');
+define('_XOBJ_ERR_LEVEL_CHANGED', 'Ο λογαριασμός δεν αποθηκεύτηκε: το επίπεδό του άλλαξε στο μεταξύ από κάποιον άλλον. Φορτώστε ξανά τον λογαριασμό και δοκιμάστε ξανά.');
+define('_XOBJ_ERR_LEVEL_NOT_SAVED', 'Δεν ήταν δυνατή η αποθήκευση του λογαριασμού.');

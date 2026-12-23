@@ -43,3 +43,6 @@ define('_CM_COMNOCOM', 'Απενεργοποίηση σχολίων');
 define('_CM_USER', 'Όνομα');
 define('_CM_EMAIL', 'Ηλεκτρονικό Ταχυδρομείο');
 define('_CM_URL', 'Ιστοσελίδα');
+
+// ---- scaffolded for [greek] from english/htdocs/language/english/comment.php ----
+define('_CM_COMPOSTNG', 'Δεν ήταν δυνατή η αποθήκευση του σχολίου.');

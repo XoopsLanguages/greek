@@ -12,3 +12,6 @@
  * Associated with editor_registry.php
  */
 define('_XOOPS_EDITOR_DHTMLTEXTAREA', 'Φόρμα DHTML με xCode');
+
+// ---- scaffolded for [greek] from english/htdocs/class/xoopseditor/textarea/language/english.php ----
+define('_XOOPS_EDITOR_TEXTAREA', 'Απλό Κείμενο');

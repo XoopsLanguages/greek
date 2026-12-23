@@ -58,3 +58,8 @@ define('_BANNERS_NO_ID', 'Δεν ανιχνεύθηκε έγκυρο ID');
 //2.7.0
 
 define('_BANNERS_NO_FLASH', '>Λυπούμαστε, τα αρχεία Flash (.swf) δεν υποστηρίζονται πλέον. Παρακαλούμε χρησιμοποιήστε μια σύγχρονη μορφή βίντεο.');
+
+// ---- scaffolded for [greek] from english/htdocs/language/english/banners.php ----
+define('_BANNERS_LOGOUT_CONFIRM', 'Αποσύνδεση από την περιοχή πελατών banner;');
+define('_BANNERS_LOGGED_OUT', 'Αποσυνδεθήκατε από την περιοχή πελατών banner.');
+define('_BANNERS_SEND_STATS_CONFIRM', 'Να σταλούν τα στατιστικά του banner %d στη διεύθυνση email του λογαριασμού σας;');
